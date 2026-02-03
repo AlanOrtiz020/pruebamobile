@@ -299,7 +299,18 @@ return [
     */
 
     'permissions' => [
+        'biometric' => false,
         'camera' => true,
+        'location' => true,
+        'microphone' => false,
+        'microphone_background' => false,
+        'network_state' => true,
+        'nfc' => false,
+        'push_notifications' => false,
+        'storage_read' => false,
+        'storage_write' => false,
+        'scanner' => false,
+        'vibrate' => false,
     ],
 
     /*

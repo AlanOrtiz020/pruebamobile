@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2263e6b402835a55229aca13c369269d",
+    "content-hash": "15e7c194a088fe3c652ef82105e477fd",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -2793,6 +2793,47 @@
                 "source": "https://github.com/NativePHP/mobile-dialog/tree/1.0.0"
             },
             "time": "2026-01-19T23:53:05+00:00"
+        },
+        {
+            "name": "nativephp/mobile-geolocation",
+            "version": "1.0.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://plugins.nativephp.com/dist/nativephp/mobile-geolocation/nativephp-mobile-geolocation-4ef5624c7af9139a67339d1b01c3bc1df2cbf9f5-zip-9ee207.zip",
+                "reference": "4ef5624c7af9139a67339d1b01c3bc1df2cbf9f5",
+                "shasum": "066fcc7e2c84559fe65f0c9bf855afdd3c9693c4"
+            },
+            "require": {
+                "nativephp/mobile": "*",
+                "php": "^8.2"
+            },
+            "type": "nativephp-plugin",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Native\\Mobile\\Providers\\GeolocationServiceProvider"
+                    ]
+                },
+                "nativephp": {
+                    "manifest": "nativephp.json"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Native\\Mobile\\Providers\\": "src/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "NativePHP",
+                    "email": "support@nativephp.com"
+                }
+            ],
+            "description": "Geolocation plugin for NativePHP Mobile - GPS location and permission handling",
+            "time": "2026-01-19T23:52:47+00:00"
         },
         {
             "name": "nesbot/carbon",

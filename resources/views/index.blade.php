@@ -30,8 +30,10 @@
         <p class="text-base">¡Bienvenido a tu app móvil con NativePHP!</p>
         <!-- Ejemplo de navegación o UI aquí -->
         <livewire:camera-component />
-        
+
         <livewire:example-dialog />
+
+        <livewire:mobile-location />
     </main>
 
     <!-- Pie de página fijo -->
